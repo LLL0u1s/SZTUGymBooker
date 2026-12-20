@@ -1,5 +1,7 @@
 # SZTU GymBooker — 深圳技术大学体育馆自动订票
 
+[![License: GPL3NC-1.0](https://img.shields.io/badge/License-GPL3NC--1.0-red.svg)](LICENSE)
+
 **向"订单创建失败！"说再见！**
 
 定时轮询订票接口，目标场次一旦有票自动下单并支付。认证通过 SSO 统一身份认证自动完成，**无需手动抓包 Token**。
@@ -145,3 +147,9 @@ sessionlist → 获取目标场次 → create (轮询) → pay → 完成
 - SSO 认证参考 [SZTU-Course-Selector](https://github.com/SummerOneTwo/SZTU-Course-Selector)
 - 目前仅适配**不需选择馆内具体场地**的场馆（健身房、游泳馆、体能中心等）
 - 订票成功后脚本自动停止
+
+---
+
+## License
+
+本项目采用 [GPL3NC-1.0](LICENSE)（[协议说明](https://github.com/LLL0u1s/gpl3nc)）许可。

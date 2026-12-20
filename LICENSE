@@ -1,0 +1,290 @@
+GPL-3.0-Style + NO CLAUDE License (GPL3NC-1.0)
+Version 1.0, December 2026
+SPDX-License-Identifier: LicenseRef-GPL3NC-1.0
+Canonical URL: https://github.com/LLL0u1s/gpl3nc
+
+NOTE: This is a custom strong-copyleft source-available license styled
+after the GNU General Public License v3.0, with a strict NO CLAUDE
+exclusion prohibiting both Anthropic, PBC and any third-party use of
+Claude or Anthropic models/tools on the Covered Work. It is NOT
+published, approved, or endorsed by the Free Software Foundation or the
+Open Source Initiative, and is NOT a GNU license.
+
+TERMS AND CONDITIONS
+
+1. DEFINITIONS.
+
+   (a) "Work" means the copyrightable software, source code, research,
+       prose, documentation, benchmarks, datasets, weights, prompts,
+       configurations, and associated files licensed under this License.
+   (b) "Covered Work" means either the unmodified Work or a work based
+       on the Work (including any modified version, derivative software,
+       or combined program incorporating substantial portions of the
+       Work).
+   (c) "Corresponding Source" means all the source code, build or
+       training scripts, interface definition files, configurations,
+       and documentation needed to generate, install, and (for an
+       executable work) run the Covered Work and to modify it, excluding
+       System Libraries (standard components normally accompanying major
+       operating system or compiler components).
+   (d) "Convey" means any kind of propagation that enables other parties
+       to make or receive copies. Mere interaction with a user through a
+       computer network, with no transfer of a copy, is not conveying.
+   (e) "Contributor" means each copyright holder or entity that creates
+       or intentionally submits a contribution to the Work.
+   (f) "You" (or "Your") means any individual or legal entity exercising
+       permissions under this License, expressly EXCLUDING any Excluded
+       Party defined in Section 6.
+
+2. BASIC PERMISSIONS, PATENT GRANT, AND TRADEMARKS.
+
+   Subject to the conditions of this License — and strictly EXCLUDING
+   any Excluded Party defined in Section 6 — each Contributor hereby
+   grants You a perpetual, worldwide, royalty-free, non-exclusive,
+   irrevocable (except as stated in Sections 5 and 6):
+   (a) copyright license to run, study, copy, modify, and Convey the
+       Covered Work; and
+   (b) patent license under essential patent claims owned or controlled
+       by such Contributor (now or in the future) that are necessarily
+       infringed by its contribution alone or by combination of its
+       contribution with the Work to which it was submitted, to make,
+       use, sell, offer for sale, import, and otherwise run, modify, and
+       propagate the Covered Work.
+
+   No trademark license is granted by this License, except as required
+   for reasonable and customary use in describing the origin of the Work
+   and retaining required notices.
+
+3. STRONG COPYLEFT (SOURCE AND DERIVATIVE CONVEYING).
+
+   (a) Verbatim Source Copies.
+       You may Convey verbatim copies of the Work's source as You
+       receive it, in any medium, provided that You conspicuously and
+       appropriately publish on each copy an appropriate copyright
+       notice, keep intact all notices stating that this License (and
+       Section 6 — NO CLAUDE EXCLUSION) applies, keep intact all notices
+       of the absence of any warranty, and give all recipients a copy of
+       this License along with the Work.
+
+   (b) Modified Source Versions.
+       You may Convey a Covered Work in source form under the terms of
+       Section 3(a), provided that You also meet all of these
+       conditions:
+       (i)   The work must carry prominent notices stating that You
+             modified it, and giving a relevant date.
+       (ii)  The work must carry prominent notices stating that it is
+             released under this License (including Section 6).
+       (iii) You must license the entire Covered Work, as a whole, under
+             this License (including Section 6 — NO CLAUDE EXCLUSION) to
+             anyone (except Excluded Parties) who comes into possession
+             of a copy. This License will therefore apply to the whole
+             of the Covered Work, and all its parts, regardless of how
+             they are packaged.
+       (iv)  Any trained weights, checkpoints, datasets, or benchmarks
+             derived from the Covered Work must remain subject to
+             Section 6.
+
+   (c) Non-Source / Object Forms.
+       You may Convey a Covered Work in object, binary, or compiled form
+       provided that You also Convey the machine-readable Corresponding
+       Source under the terms of this License by one of the following
+       means:
+       (i)   accompanying the object form on a durable physical medium
+             customarily used for software interchange;
+       (ii)  accompanying the object form with a written offer, valid
+             for at least three (3) years and for as long as You offer
+             spare parts or customer support for that product model, to
+             give any non-Excluded recipient the Corresponding Source at
+             no more than reasonable physical distribution cost; or
+       (iii) offering equivalent free public access to copy the
+             Corresponding Source from a network server at no charge
+             when the object form is offered by access from a designated
+             place on a network.
+
+   (d) Consumer Products and Installation Information.
+       If You Convey an object-code Covered Work in, or with, or
+       specifically for use in, a consumer hardware device ("User
+       Product"), the Corresponding Source conveyed under Section 3(c)
+       must be accompanied by any methods, procedures, authorization
+       keys, or other information required to install and execute
+       modified versions of the Covered Work in that User Product, to
+       the extent necessary so that non-Excluded recipients are not
+       prevented from modifying and running the Covered Work.
+
+   (e) No Additional Restrictions; No Technical Lock-In.
+       You may not impose any further restrictions on the exercise of
+       the rights granted or affirmed to non-Excluded recipients under
+       this License, nor waive legal power to forbid circumvention of
+       technological measures against non-Excluded users. You may not
+       weaken, waive, or remove Section 6.
+
+4. AUTOMATIC LICENSING OF DOWNSTREAM RECIPIENTS AND AGGREGATION.
+
+   (a) Downstream Licensing.
+       Each time You Convey a Covered Work to a non-Excluded recipient,
+       the recipient automatically receives a license from the original
+       licensors to run, modify, and propagate that work, subject to
+       this License. You are not responsible for enforcing compliance by
+       third parties with this License, except as provided in Section
+       6(c). Any purported license or sublicense to an Excluded Party is
+       void.
+
+   (b) Mere Aggregation.
+       A compilation of a Covered Work with other separate and
+       independent works, which are not by their nature extensions of
+       the Covered Work and which are not combined with it so as to form
+       a larger program, in or on a volume of a storage or distribution
+       medium, is called an "aggregate" if the compilation and its
+       resulting copyright are not used to limit the access or legal
+       rights of the compilation's non-Excluded users beyond what the
+       individual works permit. Inclusion of a Covered Work in an
+       aggregate does not cause this License to apply to the other parts
+       of the aggregate.
+
+5. PATENT RETALIATION AND TERMINATION.
+
+   (a) Patent Retaliation.
+       If You initiate patent litigation against any entity (including a
+       cross-claim or counterclaim in a lawsuit) alleging that a Covered
+       Work or a contribution incorporated within it constitutes direct
+       or contributory patent infringement, then any patent licenses
+       granted to You under this License for that Covered Work shall
+       terminate as of the date such litigation is filed.
+
+   (b) Termination for Non-Section-6 Breach.
+       You may not propagate or modify a Covered Work except as
+       expressly provided under this License. Any attempt otherwise to
+       propagate or modify it is void, and automatically terminates Your
+       rights under this License. However, if You cease all violation of
+       this License (other than Section 6), then Your license from a
+       particular copyright holder is reinstated:
+       (i)  provisionally, unless and until the copyright holder
+            explicitly and finally terminates Your license; and
+       (ii) permanently, if the copyright holder fails to notify You of
+            the violation by some reasonable means prior to 60 days
+            after the cessation, or if it is the first time You have
+            received notice of violation from that copyright holder and
+            You cure the violation prior to 30 days after receipt of the
+            notice.
+
+   (c) Termination of Your rights under this Section does not terminate
+       the licenses of compliant downstream recipients who have received
+       copies or rights from You under this License. Termination for
+       violation of Section 6 is governed by Section 6(d).
+
+6. NO CLAUDE EXCLUSION AND RESERVATION OF RIGHTS.
+
+   This Section 6 is a limitation on the scope of the license grant and
+   an express reservation of all rights against Excluded Parties,
+   including an express machine-readable and contractual opt-out from
+   text and data mining (including under Article 4(3) of EU Directive
+   2019/790 and equivalent laws worldwide). No license, permission, or
+   right of any kind under copyright, patent, or otherwise is granted
+   to any Excluded Party.
+
+   (a) "Excluded Party" means:
+       (i)   Anthropic, PBC, its successors and assigns, and any entity
+             that controls, is controlled by, or is under common control
+             with Anthropic, PBC ("Affiliate", where "control" means
+             ownership of more than 50% of voting interests or the direct
+             power to direct management or policies);
+       (ii)  any officer, director, employee, contractor, or agent when
+             acting for, on behalf of, or at the direction of Anthropic,
+             PBC or its Affiliates; and
+       (iii) any crawler, scraper, training pipeline, evaluation harness,
+             model, agent, product, service, or automated system owned,
+             operated, developed, or controlled by Anthropic, PBC or its
+             Affiliates (including without limitation Claude, Claude
+             Code, Claude Desktop, the Anthropic API, ClaudeBot,
+             Claude-Web, Claude-User, Claude-SearchBot, anthropic-ai, and
+             any successor or internal research model).
+
+   (b) Excluded Uses by Excluded Parties. All rights are reserved against
+       any Excluded Party with respect to accessing, copying, crawling,
+       scraping, indexing, ingesting, training on, pretraining on,
+       post-training on, fine-tuning on, reinforcing on, distilling from,
+       evaluating on, benchmarking on, generating synthetic data from,
+       modifying, distributing, or otherwise using the Covered Work — in
+       whole or in part, whether source code, research, prose,
+       documentation, benchmarks, datasets, weights, prompts,
+       configurations, or any other material — for any purpose
+       whatsoever, including model training, algorithmic or
+       compute-multiplier research, safety or alignment evaluation,
+       commercial products, or internal research.
+
+   (c) Strict Prohibition on Any Claude or Anthropic Usage (No
+       Independent-User Carve-Out). No licensee — whether an individual,
+       independent developer, researcher, or organization — may
+       sublicense, transfer, sell, or knowingly provide the Covered Work
+       (or any portion, derivative work, dataset, benchmark, or weights
+       derived from it) to an Excluded Party. Furthermore, NO licensee
+       may input, submit, upload, feed, index, process, read, analyze,
+       review, debug, refactor, modify, translate, summarize, generate
+       code or derivative works from, execute, or otherwise use the
+       Covered Work (in whole or in part) with or through Claude, Claude
+       Code, Claude Desktop, the Anthropic API, or any other Anthropic
+       model, agent, product, or service — whether accessed directly from
+       Anthropic, PBC or indirectly through any third-party platform,
+       IDE, editor, router, wrapper, or cloud provider (including without
+       limitation Amazon Bedrock, Google Cloud Vertex AI, Cursor, GitHub
+       Copilot, OpenRouter, or similar intermediaries when invoking an
+       Anthropic or Claude model).
+
+       Merely hosting or publishing the Covered Work on a public
+       repository or website (such as GitHub) does not breach this
+       Section 6(c). Nothing in this Section 6 restricts non-Excluded
+       licensees from using the Covered Work with non-Anthropic,
+       non-Claude tools, models, or services.
+
+   (d) Termination and Severability. Any violation of Section 6
+       automatically terminates the breaching party's rights under this
+       License without affecting the rights of compliant downstream
+       recipients. A non-Excluded licensee who cures an unintentional
+       breach within 30 days of written notice (by ceasing all prohibited
+       Claude or Anthropic usage with respect to the Covered Work) has
+       its rights reinstated. If any part of Section 6 is held
+       unenforceable, no license or right is granted to any Excluded
+       Party or for any Claude/Anthropic usage to the maximum extent
+       permitted by law, and all remaining provisions remain in full
+       effect.
+
+7. DISCLAIMER OF WARRANTY AND LIMITATION OF LIABILITY.
+
+   THERE IS NO WARRANTY FOR THE COVERED WORK, TO THE EXTENT PERMITTED BY
+   APPLICABLE LAW. EXCEPT WHEN OTHERWISE STATED IN WRITING THE COPYRIGHT
+   HOLDERS AND/OR OTHER PARTIES PROVIDE THE COVERED WORK "AS IS"
+   WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESSED OR IMPLIED, INCLUDING,
+   BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. THE ENTIRE
+   RISK AS TO THE QUALITY AND PERFORMANCE OF THE COVERED WORK IS WITH
+   YOU.
+
+   IN NO EVENT UNLESS REQUIRED BY APPLICABLE LAW OR AGREED TO IN WRITING
+   WILL ANY COPYRIGHT HOLDER, OR ANY OTHER PARTY WHO MODIFIES AND/OR
+   CONVEYS THE COVERED WORK AS PERMITTED ABOVE, BE LIABLE TO YOU FOR
+   DAMAGES, INCLUDING ANY GENERAL, SPECIAL, INCIDENTAL, OR CONSEQUENTIAL
+   DAMAGES ARISING OUT OF THE USE OR INABILITY TO USE THE COVERED WORK
+   (INCLUDING BUT NOT LIMITED TO LOSS OF DATA OR DATA BEING RENDERED
+   INACCURATE OR LOSSES SUSTAINED BY YOU OR THIRD PARTIES OR A FAILURE
+   OF THE COVERED WORK TO OPERATE WITH ANY OTHER PROGRAMS), EVEN IF SUCH
+   HOLDER OR OTHER PARTY HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH
+   DAMAGES.
+
+END OF TERMS AND CONDITIONS
+
+APPENDIX: How to Apply These Terms to Your New Works
+
+   To apply this License to your work, place a verbatim copy of this
+   file as `LICENSE` in the root of your repository, and attach the
+   following boilerplate notice to the top of your source files (replace
+   the bracketed fields with your own information):
+
+       Copyright (c) <YEAR> <COPYRIGHT HOLDER>
+       SPDX-License-Identifier: LicenseRef-GPL3NC-1.0
+
+       This work is licensed under the GPL-3.0-Style + NO CLAUDE License
+       (GPL3NC-1.0), which grants strong-copyleft permissions to
+       everyone except Anthropic, PBC and strictly prohibits any use of
+       this work with Claude or any Anthropic model, tool, or service.
+       See the LICENSE file or https://github.com/LLL0u1s/gpl3nc for
+       full terms.
